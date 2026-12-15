@@ -162,25 +162,38 @@ The UI is intentionally kept exactly as the original hackathon build — plain b
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Harshitjhamb/Bengaluru_traffic_Congestion
-cd Bengaluru_traffic_Congestion
+git clone https://github.com/Kartik-1818/Bengaluru_Traffic_Congestion.git
+cd Bengaluru_Traffic_Congestion
 ```
 
 ### 2. Create a virtual environment (recommended)
+
+**macOS / Linux**
 ```bash
 python -m venv venv
-source venv/bin/activate        # macOS / Linux
-venv\Scripts\activate           # Windows
+source venv/bin/activate
+```
+
+**Windows PowerShell**
+```powershell
+python -m venv venv
+venv\Scripts\Activate.ps1
+```
+
+If PowerShell blocks script execution, activate the environment from Command Prompt instead:
+```bat
+venv\Scripts\activate.bat
 ```
 
 ### 3. Install dependencies
 ```bash
-pip install -r requirements.txt
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
 ```
 
 ### 4. Run the Streamlit app
 ```bash
-streamlit run app/app_v2.py
+python -m streamlit run app/app_v2.py
 ```
 
 The app will open at `http://localhost:8501` in your browser.
